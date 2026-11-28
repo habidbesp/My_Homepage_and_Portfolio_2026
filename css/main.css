@@ -25,6 +25,7 @@
 }
 
 .main-title h1 {
+  color: var(--brand-2);
   font-weight: var(--font-regular);
   font-size: 7.3125rem;
   line-height: 1.1453;
@@ -36,6 +37,9 @@
 }
 
 .presentation-card {
+  font-family: var(--font-monospace);
+  font-size: 0.875rem;
+  font-weight: var(--font-regular);
   padding: 1.5rem;
   border: 0.25rem solid var(--white);
   border-radius: 7.25rem 0;
@@ -43,7 +47,7 @@
 
 .programmer-illustration {
   margin: auto;
-  width: 6rem;
+  width: 6.5rem;
   aspect-ratio: 1;
   border: 0.3rem solid var(--brand-1);
   border-radius: 50%;
@@ -51,6 +55,19 @@
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
+}
+
+.presentation-card-name {
+  margin-top: 1rem;
+}
+
+.presentation-card-name > * {
+  text-align: center;
+}
+
+.presentation-card-name h3 {
+  font-size: 2rem;
+  font-weight: var(--font-medium);
 }
 
 .hero-content {
