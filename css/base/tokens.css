@@ -1,0 +1,143 @@
+:root {
+  /* Primitive tokens – Neutral colors */
+  --color-white: #ffffff;
+
+  --color-gray-800: #43454d;
+  --color-gray-900: #292f36;
+  --color-gray-950: #1a1e23;
+
+  /* Primitive tokens – Brand colors */
+  --color-aqua-200: #98faec;
+  --color-aqua-500: #12f7d6;
+
+  /* Primitive tokens – Technology colors */
+  --color-html: #e54f26;
+  --color-css: #0c73b8;
+  --color-js: #e7a020;
+  --color-react: #28a9e0;
+
+  /* Semantic color tokens */
+  --color-text-primary: var(--color-white);
+  --color-text-dark: var(--color-gray-900);
+
+  --color-background-primary: var(--color-gray-900);
+  --color-background-secondary: var(--color-gray-950);
+
+  --color-accent-primary: var(--color-aqua-500);
+  --color-accent-secondary: var(--color-aqua-200);
+
+  --color-tech-html: var(--color-html);
+  --color-tech-css: var(--color-css);
+  --color-tech-js: var(--color-js);
+  --color-tech-react: var(--color-react);
+
+  /* Typography Tokens */
+
+  /* Primitive font-size Tokens */
+  --font-size-117: 7.3125rem;
+  --font-size-64: 4rem;
+  --font-size-48: 3rem;
+  --font-size-32: 2rem;
+  --font-size-24: 1.5rem;
+  --font-size-20: 1.25rem;
+  --font-size-16: 1rem;
+  --font-size-14: 0.875rem;
+
+  /* Semantic Font Sizes */
+  --font-size-display-xl: var(--font-size-117);
+  --font-size-display-lg: var(--font-size-64);
+
+  --font-size-heading-lg: var(--font-size-32);
+
+  --font-size-button-ubuntu: var(--font-size-20);
+  --font-size-article-ubuntu: var(--font-size-16);
+  --font-size-paragraph-ubuntu: var(--font-size-16);
+  --font-size-label-ubuntu: var(--font-size-14);
+
+  --font-size-number-monospace: var(--font-size-48);
+  --font-size-logo-monospace: var(--font-size-32);
+  --font-size-menu-monospace: var(--font-size-24);
+  --font-size-media-monospace: var(--font-size-16);
+  --font-size-paragraph-monospace: var(--font-size-20);
+  --font-size-code-monospace: var(--font-size-14);
+
+  /* Primitive line-height Tokens */
+  --line-height-134: 8.375rem;
+  --line-height-72: 4.5rem;
+  --line-height-62: 3.875rem;
+  --line-height-42: 2.625rem;
+  --line-height-36: 2.25rem;
+  --line-height-32: 2rem;
+  --line-height-24: 1.5rem;
+  --line-height-20: 1.25rem;
+  --line-height-18: 1.125rem;
+  --line-height-16: 1rem;
+
+  /* Semantic line-height Tokens */
+
+  --line-height-display-xl: calc(var(--line-height-134) / var(--font-size-117));
+  --line-height-display-lg: calc(var(--line-height-72) / var(--font-size-64));
+
+  --line-height-heading-lg-ubuntu: calc(
+    var(--line-height-36) / var(--font-size-32)
+  );
+  --line-height-button-ubuntu: calc(
+    var(--line-height-24) / var(--font-size-20)
+  );
+  --line-height-article-ubuntu: calc(
+    var(--line-height-32) / var(--font-size-16)
+  );
+  --line-height-paragraph-ubuntu: calc(
+    var(--line-height-18) / var(--font-size-16)
+  );
+  --line-height-label-ubuntu: calc(var(--line-height-16) / var(--font-size-14));
+
+  --line-height-number-monospace: calc(
+    var(--line-height-62) / var(--font-size-48)
+  );
+  --line-height-heading-lg-monospace: calc(
+    var(--line-height-42) / var(--font-size-32)
+  );
+  --line-height-logo-monospace: calc(
+    var(--line-height-42) / var(--font-size-32)
+  );
+  --line-height-menu-monospace: calc(
+    var(--line-height-32) / var(--font-size-24)
+  );
+  --line-height-media-monospace: calc(
+    var(--line-height-20) / var(--font-size-16)
+  );
+  --line-height-paragraph-monospace: calc(
+    var(--line-height-20) / var(--font-size-16)
+  );
+  --line-height-code-monospace: calc(
+    var(--line-height-18) / var(--font-size-14)
+  );
+
+  /* Primitive font-weight Tokens */
+  --font-weight-300: 300;
+  --font-weight-400: 400;
+  --font-weight-500: 500;
+
+  /* Semantic Font Weights */
+  --font-light: var(--font-weight-300);
+  --font-regular: var(--font-weight-400);
+  --font-medium: var(--font-weight-500);
+
+  /* Primitive font-family Tokens */
+  --font-ubuntu: "Ubuntu", sans-serif;
+  --font-ibm-plex-mono: "IBM Plex Mono", monospace;
+
+  /* Semantic Font Families */
+  --font-family-primary: var(--font-ubuntu);
+  --font-family-monospace: var(--font-ibm-plex-mono);
+
+  /* Primitive Spacing Tokens */
+  --spacing-4: 0.25rem;
+  --spacing-8: 0.5rem;
+  --spacing-16: 1rem;
+  --spacing-24: 1.5rem;
+  --spacing-32: 2rem;
+  --spacing-48: 3rem;
+  --spacing-64: 4rem;
+}

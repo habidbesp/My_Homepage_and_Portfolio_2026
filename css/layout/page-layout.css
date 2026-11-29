@@ -1,5 +1,5 @@
 .page-wrapper {
-  background-color: var(--bg-1);
+  background-color: var(--color-background-primary);
   max-width: 120em;
   margin: auto;
   display: grid;

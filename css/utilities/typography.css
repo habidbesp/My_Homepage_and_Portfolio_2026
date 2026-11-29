@@ -1,0 +1,124 @@
+/* Ubuntu */
+/* BG text-U */
+.text-display-xl {
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-regular);
+  font-size: var(--font-size-display-xl);
+  line-height: var(--line-height-display-xl);
+}
+
+/* H1-U */
+.text-display-lg {
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-regular);
+  font-size: var(--font-size-display-lg);
+  line-height: var(--line-height-display-lg);
+}
+
+/* H2-U */
+.text-heading-lg-ubuntu {
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-regular);
+  font-size: var(--font-size-heading-lg);
+  line-height: var(--line-height-heading-lg-ubuntu);
+}
+
+/* Button-U */
+.text-button-ubuntu {
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-regular);
+  font-size: var(--font-size-button-ubuntu);
+  line-height: var(--line-height-button-ubuntu);
+}
+
+/* Article-U */
+.text-article-ubuntu {
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-light);
+  font-size: var(--font-size-article-ubuntu);
+  line-height: var(--line-height-article-ubuntu);
+}
+
+/* Para-U */
+.text-paragraph-ubuntu {
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-light);
+  font-size: var(--font-size-paragraph-ubuntu);
+  line-height: var(--line-height-paragraph-ubuntu);
+}
+
+/* Label-U-M */
+.text-paragraph-ubuntu--medium {
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-medium);
+  font-size: var(--font-size-paragraph-ubuntu);
+  line-height: var(--line-height-paragraph-ubuntu);
+}
+
+/* Label-U-L */
+.text-paragraph-ubuntu--light {
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-light);
+  font-size: var(--font-size-paragraph-ubuntu);
+  line-height: var(--line-height-paragraph-ubuntu);
+}
+
+/* ************************************************** */
+/* ************************************************** */
+/* IBM Plex Mono */
+
+/* Number-M */
+.text-number-monospace {
+  font-family: var(--font-family-monospace);
+  font-weight: var(--font-medium);
+  font-size: var(--font-size-number-monospace);
+  line-height: var(--line-height-number-monospace);
+}
+
+/* H2-M */
+.text-heading-lg-monospace {
+  font-family: var(--font-family-monospace);
+  font-weight: var(--font-medium);
+  font-size: var(--font-size-heading-lg);
+  line-height: var(--line-height-heading-lg-monospace);
+}
+
+/* Logo-M */
+.text-logo-monospace {
+  font-family: var(--font-family-monospace);
+  font-weight: var(--font-medium);
+  font-size: var(--font-size-logo-monospace);
+  line-height: var(--line-height-logo-monospace);
+}
+
+/* Menu-M */
+.text-menu-monospace {
+  font-family: var(--font-family-monospace);
+  font-weight: var(--font-regular);
+  font-size: var(--font-size-menu-monospace);
+  line-height: var(--line-height-menu-monospace);
+}
+
+/* Media-M */
+.text-media-monospace {
+  font-family: var(--font-family-monospace);
+  font-weight: var(--font-regular);
+  font-size: var(--font-size-media-monospace);
+  line-height: var(--line-height-media-monospace);
+}
+
+/* Para-M */
+.text-paragraph-monospace {
+  font-family: var(--font-family-monospace);
+  font-weight: var(--font-regular);
+  font-size: var(--font-size-paragraph-monospace);
+  line-height: var(--line-height-paragraph-monospace);
+}
+
+/* Code-M */
+.text-code-monospace {
+  font-family: var(--font-family-monospace);
+  font-weight: var(--font-regular);
+  font-size: var(--font-size-code-monospace);
+  line-height: var(--line-height-code-monospace);
+}
