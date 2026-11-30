@@ -3,6 +3,9 @@
 @import url(./base/reset.css);
 @import url(./base/global.css);
 
+@import url(./components/presentation-card.css);
+@import url(./components/contact-link.css);
+
 @import url(./layout/page-layout.css);
 @import url(./layout/navigation.css);
 @import url(./layout/header.css);
@@ -28,56 +31,6 @@
 
 .main-title h1 {
   color: var(--color-accent-secondary);
-  font-weight: var(--font-regular);
-  font-size: var(--font-size-display-xl);
-  line-height: var(--line-height-display-xl);
-}
-
-.presentation-card-container {
-  padding: 0 4rem;
-  grid-area: presentation-card-container;
-}
-
-.presentation-card {
-  font-family: var(--font-family-code);
-  font-size: 0.875rem;
-  font-weight: var(--font-regular);
-  padding: 1.5rem;
-  border: 0.25rem solid var(--color-text-primary);
-  border-radius: 7.25rem 0;
-  display: grid;
-  grid-template-rows: repeat(3, auto);
-  gap: 2rem;
-}
-
-.programmer-illustration {
-  margin: auto;
-  width: 6.5rem;
-  aspect-ratio: 1;
-  border: 0.3rem solid var(--color-accent-primary);
-  border-radius: 50%;
-  background-image: url(../assets/images/programmer.png);
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
-}
-
-.presentation-card-name {
-  margin-top: 1rem;
-}
-
-.presentation-card-name > * {
-  text-align: center;
-}
-
-.presentation-card-name h3 {
-  font-size: 2rem;
-  line-height: 1.3125;
-  font-weight: var(--font-medium);
-}
-
-.presentation-card-name p {
-  line-height: 1.286;
 }
 
 .hero-content {

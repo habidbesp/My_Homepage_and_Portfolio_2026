@@ -30,48 +30,14 @@ header {
   color: var(--color-accent-primary);
 }
 
-.social-media {
+.header-links {
   display: grid;
   grid-template-columns: repeat(2, max-content);
   gap: 2rem;
   justify-self: end;
 }
 
-.social-media-link {
-  font-size: 1rem;
-  display: grid;
-  grid-template-columns: repeat(2, max-content);
-  gap: 0.5rem;
-  align-items: end;
-}
-
-.social-media-link > span {
-  transition: color 0.3s linear;
-}
-
-.social-media-link:hover > span {
-  color: var(--color-accent-primary);
-}
-
-.social-icon-wrapper {
-  width: fit-content;
-  height: fit-content;
-  padding: 0.2rem;
-  border-radius: 0.4rem;
-  transition: background-color 0.3s linear;
-}
-
-.social-media-link:hover .social-icon-wrapper {
-  background-color: var(--color-accent-primary);
-}
-
-.social-icon {
-  width: 1.25rem;
-  aspect-ratio: 1;
-  color: var(--color-accent-primary);
-  transition: color 0.3s linear;
-}
-
-.social-media-link:hover .social-icon {
-  color: var(--color-gray-900);
+header .contact-link {
+  --link-gap: 0.3rem;
+  --icon-size: 1.25rem;
 }

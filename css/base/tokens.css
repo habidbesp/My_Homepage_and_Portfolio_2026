@@ -58,7 +58,7 @@
   --font-size-logo-monospace: var(--font-size-32);
   --font-size-menu-monospace: var(--font-size-24);
   --font-size-media-monospace: var(--font-size-16);
-  --font-size-paragraph-monospace: var(--font-size-20);
+  --font-size-paragraph-monospace: var(--font-size-16);
   --font-size-code-monospace: var(--font-size-14);
 
   /* Primitive line-height Tokens */
@@ -75,44 +75,22 @@
 
   /* Semantic line-height Tokens */
 
-  --line-height-display-xl: calc(var(--line-height-134) / var(--font-size-117));
-  --line-height-display-lg: calc(var(--line-height-72) / var(--font-size-64));
+  --line-height-display-xl: 1.1453;
+  --line-height-display-lg: 1.125;
 
-  --line-height-heading-lg-ubuntu: calc(
-    var(--line-height-36) / var(--font-size-32)
-  );
-  --line-height-button-ubuntu: calc(
-    var(--line-height-24) / var(--font-size-20)
-  );
-  --line-height-article-ubuntu: calc(
-    var(--line-height-32) / var(--font-size-16)
-  );
-  --line-height-paragraph-ubuntu: calc(
-    var(--line-height-18) / var(--font-size-16)
-  );
-  --line-height-label-ubuntu: calc(var(--line-height-16) / var(--font-size-14));
+  --line-height-heading-lg-ubuntu: 1.125;
+  --line-height-button-ubuntu: 1.2;
+  --line-height-article-ubuntu: 2;
+  --line-height-paragraph-ubuntu: 1.125;
+  --line-height-label-ubuntu: 1.1429;
 
-  --line-height-number-monospace: calc(
-    var(--line-height-62) / var(--font-size-48)
-  );
-  --line-height-heading-lg-monospace: calc(
-    var(--line-height-42) / var(--font-size-32)
-  );
-  --line-height-logo-monospace: calc(
-    var(--line-height-42) / var(--font-size-32)
-  );
-  --line-height-menu-monospace: calc(
-    var(--line-height-32) / var(--font-size-24)
-  );
-  --line-height-media-monospace: calc(
-    var(--line-height-20) / var(--font-size-16)
-  );
-  --line-height-paragraph-monospace: calc(
-    var(--line-height-20) / var(--font-size-16)
-  );
-  --line-height-code-monospace: calc(
-    var(--line-height-18) / var(--font-size-14)
-  );
+  --line-height-number-monospace: 1.2917;
+  --line-height-heading-lg-monospace: 1.3125;
+  --line-height-logo-monospace: 1.3125;
+  --line-height-menu-monospace: 1.3333;
+  --line-height-media-monospace: 1.25;
+  --line-height-paragraph-monospace: 1.25;
+  --line-height-code-monospace: 1.2857;
 
   /* Primitive font-weight Tokens */
   --font-weight-300: 300;
@@ -120,9 +98,9 @@
   --font-weight-500: 500;
 
   /* Semantic Font Weights */
-  --font-light: var(--font-weight-300);
-  --font-regular: var(--font-weight-400);
-  --font-medium: var(--font-weight-500);
+  --font-weight-light: var(--font-weight-300);
+  --font-weight-regular: var(--font-weight-400);
+  --font-weight-medium: var(--font-weight-500);
 
   /* Primitive font-family Tokens */
   --font-ubuntu: "Ubuntu", sans-serif;

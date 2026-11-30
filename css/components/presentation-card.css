@@ -1,0 +1,65 @@
+.presentation-card-container {
+  padding: 0 4rem;
+  grid-area: presentation-card-container;
+}
+
+.presentation-card {
+  padding: 1.5rem;
+  outline: 0.25rem solid var(--color-white);
+  border-radius: 10rem 0;
+  box-shadow: -0.5rem -0.5rem 0.125rem var(--color-accent-primary);
+  display: grid;
+  grid-template-rows: repeat(3, max-content);
+  gap: 2rem;
+}
+
+.programmer-illustration {
+  margin: auto;
+  width: 6.5rem;
+  aspect-ratio: 1;
+  border: 0.3rem solid var(--color-accent-primary);
+  border-radius: 50%;
+  background-image: url(../../assets/images/programmer.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.presentation-card-name {
+  margin-top: 1rem;
+}
+
+.presentation-card-name > * {
+  text-align: center;
+}
+.presentation-card-resources {
+  display: grid;
+  grid-template-rows: repeat(2, max-content);
+  gap: 1rem;
+}
+
+.contact-links {
+  display: grid;
+  grid-template-rows: repeat(4, max-content);
+  gap: 1rem;
+}
+
+.presentation-card .contact-link {
+  --link-gap: 0.8rem;
+  --icon-size: 0.875rem;
+}
+
+.presentation-card .technology-badges {
+  display: grid;
+  grid-template-columns: repeat(4, max-content);
+  /* grid-template-rows: repeat(2, max-content); */
+  gap: 1rem;
+}
+
+.presentation-card-badge {
+  margin: auto;
+  padding: 0 0.5rem;
+  background-color: var(--color-accent-primary);
+  color: var(--color-text-dark);
+  border-radius: 0.5rem;
+}

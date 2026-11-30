@@ -1,0 +1,38 @@
+.contact-link {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: var(--link-gap, 0.5rem);
+  align-items: center;
+  justify-self: start;
+}
+
+.contact-link > span {
+  transition: color 0.3s linear;
+}
+
+.contact-link:hover > span {
+  color: var(--color-accent-primary);
+}
+
+.icon-wrapper {
+  width: fit-content;
+  height: fit-content;
+  padding: 0.2rem;
+  border-radius: 0.4rem;
+  transition: background-color 0.3s linear;
+}
+
+.contact-link:hover .icon-wrapper {
+  background-color: var(--color-accent-primary);
+}
+
+.icon {
+  width: var(--icon-size, 1.25rem);
+  aspect-ratio: 1;
+  color: var(--color-accent-primary);
+  transition: color 0.3s linear;
+}
+
+.contact-link:hover .icon {
+  color: var(--color-gray-900);
+}
