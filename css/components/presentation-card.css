@@ -4,6 +4,8 @@
 }
 
 .presentation-card {
+  min-width: 20rem;
+  min-height: 32.5rem;
   padding: 1.5rem;
   outline: 0.25rem solid var(--color-white);
   border-radius: 10rem 0;
@@ -15,6 +17,7 @@
 
 .programmer-illustration {
   margin: auto;
+
   width: 6.5rem;
   aspect-ratio: 1;
   border: 0.3rem solid var(--color-accent-primary);
