@@ -1,0 +1,6 @@
+.icon {
+  width: var(--icon-size, 1.25rem);
+  aspect-ratio: 1;
+  color: var(--color-icon-custom, var(--color-accent-primary));
+  transition: color 0.3s linear;
+}

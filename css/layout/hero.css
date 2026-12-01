@@ -1,0 +1,27 @@
+.hero {
+  padding: 4rem 0 8rem;
+
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  grid-template-rows: repeat(2, auto);
+  grid-template-areas:
+    "title title title"
+    "presentation-card-container hero-content highlights-container";
+}
+
+.main-title {
+  grid-area: title;
+  margin: 0 auto 4rem auto;
+}
+
+.main-title h1 {
+  color: var(--color-accent-secondary);
+}
+
+.hero-content {
+  grid-area: hero-content;
+}
+
+.highlights-container {
+  grid-area: highlights-container;
+}

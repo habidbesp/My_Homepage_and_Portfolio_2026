@@ -50,9 +50,9 @@
 }
 
 .presentation-card .technology-badges {
+  justify-self: start;
   display: grid;
-  grid-template-columns: repeat(4, max-content);
-  /* grid-template-rows: repeat(2, max-content); */
+  grid-template-columns: repeat(4, min-content);
   gap: 1rem;
 }
 
