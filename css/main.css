@@ -10,6 +10,7 @@
 @import url(./layout/hero.css);
 
 @import url(./utilities/typography.css);
+@import url(./utilities/utility-classes.css);
 
 @import url(./components/presentation-card.css);
 @import url(./components/icon.css);

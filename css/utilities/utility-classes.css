@@ -1,0 +1,7 @@
+.text-accent-primary {
+  color: var(--color-accent-primary);
+}
+
+.title-line {
+  display: block;
+}

@@ -31,6 +31,34 @@
   gap: 2rem;
 }
 
+.title-container {
+  position: relative;
+}
+
+.title-container::before {
+  content: "<h1>";
+  font-family: var(--font-family-monospace);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-code-monospace);
+  line-height: var(--line-height-code-monospace);
+  color: var(--color-accent-primary);
+}
+
+.title-container h1::after {
+  content: "</h1>";
+
+  font-family: var(--font-family-monospace);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-code-monospace);
+  line-height: var(--line-height-code-monospace);
+  color: var(--color-accent-primary);
+}
+
+.title-container h1 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
 .highlights-container {
   grid-area: highlights-container;
 }
