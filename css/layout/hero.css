@@ -2,6 +2,7 @@
   padding: 4rem 0 8rem;
 
   display: grid;
+  align-items: center;
   grid-template-columns: repeat(3, auto);
   grid-template-rows: repeat(2, auto);
   grid-template-areas:
@@ -18,8 +19,16 @@
   color: var(--color-accent-secondary);
 }
 
+.presentation-card-container {
+  padding: 0 8rem;
+  grid-area: presentation-card-container;
+}
+
 .hero-content {
   grid-area: hero-content;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 2rem;
 }
 
 .highlights-container {

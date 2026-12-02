@@ -8,18 +8,35 @@
   gap: 1rem;
 }
 
+.button:hover {
+  cursor: pointer;
+}
+
+.button .icon {
+  --icon-size: 1.5rem;
+}
+
 .button-white {
   background-color: var(--color-white);
   color: var(--color-text-dark);
 }
 
 .button-solid {
+  background-color: var(--color-accent-primary);
+  color: var(--color-text-dark);
+}
+
+.button-solid .icon,
+.button-white .icon {
+  --color-icon-custom: var(--color-text-dark);
 }
 
 .button-stroke {
+  background-color: var(--color-background-primary);
+  color: var(--color-text-primary);
+  box-shadow: inset 0 0 0 0.125rem var(--color-accent-primary);
 }
 
-.button .icon {
-  --color-icon-custom: var(--color-text-dark);
-  --icon-size: 1.5rem;
+.button-stroke .icon {
+  --color-icon-custom: var(--color-text-primary);
 }
