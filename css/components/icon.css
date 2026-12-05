@@ -4,3 +4,8 @@
   color: var(--color-icon-custom, var(--color-accent-primary));
   transition: color 0.3s linear;
 }
+
+/* variables
+--icon-size
+--color-icon-custom
+*/

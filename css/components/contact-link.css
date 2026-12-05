@@ -12,20 +12,35 @@
 
 .contact-link:hover > span {
   color: var(--color-accent-primary);
+  text-decoration: underline;
 }
 
 .icon-wrapper {
   width: fit-content;
   height: fit-content;
-  padding: 0.2rem;
-  border-radius: 0.4rem;
+  padding: var(--padding-icon, 0.2rem);
+  background-color: var(--background-color-icon);
+  border-radius: var(--border-radius-icon, 0.4rem);
   transition: background-color 0.3s linear;
 }
 
 .contact-link:hover .icon-wrapper {
-  background-color: var(--color-accent-primary);
+  background-color: var(--background-icon-hover, var(--color-accent-primary));
 }
 
 .contact-link:hover .icon {
-  color: var(--color-gray-900);
+  color: var(--color-icon-hover, var(--color-gray-900));
 }
+
+/* variables for this component 
+--border-radius-icon
+--link-gap 
+--background-color-icon
+--background-icon-hover 
+--color-icon-hover 
+--padding-icon
+
+In the .icon class (document icon)
+--icon-size
+--color-icon-custom
+*/
