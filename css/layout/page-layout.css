@@ -15,6 +15,10 @@ main {
   grid-area: main;
 }
 
+main hr {
+  border: 0.0625rem solid var(--color-gray-800);
+}
+
 footer {
   grid-area: footer;
 }
