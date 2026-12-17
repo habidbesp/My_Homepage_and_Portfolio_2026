@@ -1,7 +1,9 @@
 .nav-container {
   padding-top: 4rem;
   padding-left: 4rem;
-  grid-area: nav-container;
+  position: absolute;
+  background-color: transparent;
+  height: 100%;
 }
 
 .sticky-navigation {

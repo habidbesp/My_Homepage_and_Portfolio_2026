@@ -1,6 +1,5 @@
 .hero {
-  padding: 4rem 0 8rem;
-
+  padding: 4rem 8rem 8rem;
   display: grid;
   align-items: center;
   grid-template-columns: auto auto auto;

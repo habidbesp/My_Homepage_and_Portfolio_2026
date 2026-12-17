@@ -4,19 +4,22 @@
   margin: auto;
   display: grid;
   grid-template-columns: 8rem 1fr 8rem;
-  grid-template-rows: auto auto auto;
+  grid-template-rows: repeat(4, auto);
   grid-template-areas:
     ". header ."
-    "nav-container main ."
+    ". hr ."
+    "main main main"
     "footer footer footer ";
 }
 
 main {
   grid-area: main;
+  position: relative;
 }
 
-main hr {
+.header-main-hr {
   border: 0.0625rem solid var(--color-gray-800);
+  grid-area: hr;
 }
 
 footer {
