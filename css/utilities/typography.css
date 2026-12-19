@@ -63,6 +63,15 @@
   line-height: var(--line-height-label-ubuntu);
 }
 
+/* Quote-U */
+.text-quote-ubuntu {
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-weight-regular);
+  font-style: var(--font-style-quote);
+  font-size: var(--font-size-quote-ubuntu);
+  line-height: var(--line-height-quote-ubuntu);
+}
+
 /* ************************************************** */
 /* ************************************************** */
 /* IBM Plex Mono */
@@ -121,4 +130,13 @@
   font-weight: var(--font-weight-regular);
   font-size: var(--font-size-code-monospace);
   line-height: var(--line-height-code-monospace);
+}
+
+/* Location-M */
+.text-location-monospace {
+  font-family: var(--font-family-monospace);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-location);
+  line-height: var(--line-height-location-monospace);
+  text-transform: var(--text-transform-location);
 }

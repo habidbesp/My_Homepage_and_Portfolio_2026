@@ -40,8 +40,10 @@
   --font-size-32: 2rem;
   --font-size-24: 1.5rem;
   --font-size-20: 1.25rem;
+  --font-size-18: 1.125rem;
   --font-size-16: 1rem;
   --font-size-14: 0.875rem;
+  --font-size-12: 0.75rem;
 
   /* Semantic Font Sizes */
   --font-size-display-xl: var(--font-size-117);
@@ -53,6 +55,7 @@
   --font-size-article-ubuntu: var(--font-size-16);
   --font-size-paragraph-ubuntu: var(--font-size-16);
   --font-size-label-ubuntu: var(--font-size-14);
+  --font-size-quote-ubuntu: var(--font-size-20);
 
   --font-size-number-monospace: var(--font-size-48);
   --font-size-logo-monospace: var(--font-size-32);
@@ -60,6 +63,7 @@
   --font-size-media-monospace: var(--font-size-16);
   --font-size-paragraph-monospace: var(--font-size-16);
   --font-size-code-monospace: var(--font-size-14);
+  --font-size-location: var(--font-size-12);
 
   /* Primitive line-height Tokens */
   --line-height-134: 8.375rem;
@@ -83,6 +87,7 @@
   --line-height-article-ubuntu: 2;
   --line-height-paragraph-ubuntu: 1.125;
   --line-height-label-ubuntu: 1.1429;
+  --line-height-quote-ubuntu: 1.5;
 
   --line-height-number-monospace: 1.2917;
   --line-height-heading-lg-monospace: 1.3125;
@@ -91,6 +96,7 @@
   --line-height-media-monospace: 1.25;
   --line-height-paragraph-monospace: 1.25;
   --line-height-code-monospace: 1.2857;
+  --line-height-location-monospace: 1.5;
 
   /* Primitive font-weight Tokens */
   --font-weight-300: 300;
@@ -101,6 +107,16 @@
   --font-weight-light: var(--font-weight-300);
   --font-weight-regular: var(--font-weight-400);
   --font-weight-medium: var(--font-weight-500);
+
+  /* Primitive font-style Tokens */
+  --font-style-italic: italic;
+  /* Semantic font-style Tokens */
+  --font-style-quote: var(--font-style-italic);
+
+  /* Primitive text-transform */
+  --text-transform-uppercase: uppercase;
+  /* Semantic text-transform */
+  --text-transform-location: var(--text-transform-uppercase);
 
   /* Primitive font-family Tokens */
   --font-ubuntu: "Ubuntu", sans-serif;
