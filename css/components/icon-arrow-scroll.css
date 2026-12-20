@@ -1,0 +1,25 @@
+.icon-arrow-scroll {
+  width: 2rem;
+  height: 8.75rem;
+}
+
+.arrow-scroll-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.closing-tag {
+  position: relative;
+}
+
+.closing-tag::after {
+  content: "</>";
+  position: absolute;
+  font-size: 10.5rem;
+  color: var(--color-accent-primary);
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-weight-regular);
+  top: 0;
+  left: 65%;
+}

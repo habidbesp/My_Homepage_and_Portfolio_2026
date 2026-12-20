@@ -22,12 +22,6 @@
   pointer-events: none;
 }
 
-.about-me-title {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
 .about-me-content-image {
   padding-left: 8rem;
   padding-right: 4rem;

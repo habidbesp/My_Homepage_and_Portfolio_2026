@@ -2,6 +2,50 @@
   color: var(--color-accent-primary);
 }
 
+.text-dark {
+  color: var(--color-text-dark);
+}
+
+.text-white {
+  color: var(--color-white);
+}
+
+.text-gray {
+  color: var(--color-text-gray);
+}
+
 .title-line {
   display: block;
+}
+
+.bg-html {
+  background-color: var(--color-html);
+}
+
+.text-html {
+  color: var(--color-html);
+}
+
+.bg-css {
+  background-color: var(--color-css);
+}
+
+.text-css {
+  color: var(--color-css);
+}
+
+.bg-js {
+  background-color: var(--color-js);
+}
+
+.text-js {
+  color: var(--color-js);
+}
+
+.bg-react {
+  background-color: var(--color-react);
+}
+
+.text-react {
+  color: var(--color-react);
 }
