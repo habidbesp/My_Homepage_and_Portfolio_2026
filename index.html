@@ -502,39 +502,121 @@
               </p>
             </div>
           </div>
-          <div class="mouse-container">
-            <h2>Contact</h2>
-            <p>Send me a message if this page is in your interest</p>
-            <h3>Send me a message</h3>
-            <form action="">
-              <div>
-                <label for="name">Your Name</label>
-                <input type="text" id="name" />
-              </div>
-              <div>
-                <label for="email">Enter your email</label>
-                <input type="text" />
-              </div>
-              <div>
-                <label for="message">Enter your message</label>
-                <textarea name="message" id="message"></textarea>
+          <div class="contact-content">
+            <div class="form-heading">
+              <h3 class="text-logo-monospace text-accent-primary">
+                Send me a message
+              </h3>
+            </div>
+            <form action="" class="form">
+              <div class="form-name-wrapper">
+                <label
+                  for="name"
+                  class="text-accent-primary text-paragraph-ubuntu"
+                  >Your name *</label
+                >
+                <input
+                  type="text"
+                  name="message"
+                  id="name"
+                  placeholder="Enter your name"
+                  autocomplete="given-name"
+                  class="form-input text-paragraph-ubuntu text-white"
+                />
               </div>
 
-              <button>
-                Send Message <img src="./assets/icons/icon-send.svg" alt="" />
-              </button>
+              <div class="form-email-wrapper">
+                <label
+                  for="email"
+                  class="text-accent-primary text-paragraph-ubuntu"
+                  >Your email *</label
+                >
+                <input
+                  type="email"
+                  name="message"
+                  id="email"
+                  placeholder="Enter your email"
+                  autocomplete="email"
+                  class="form-input text-paragraph-ubuntu text-white"
+                />
+              </div>
+
+              <div class="form-textarea-wrapper">
+                <label
+                  for="message"
+                  class="text-accent-primary text-paragraph-ubuntu"
+                  >Your message *</label
+                >
+                <textarea
+                  name="message"
+                  id="message"
+                  placeholder="Enter your message"
+                  class="form-textarea text-paragraph-ubuntu text-white"
+                ></textarea>
+              </div>
+
+              <div class="form-button-wrapper">
+                <button
+                  class="button button-solid text-button-ubuntu u-mx-auto"
+                >
+                  Send Message
+                  <svg aria-hidden="true" class="icon">
+                    <use
+                      href="assets/icons/sprites/icon-sprite.svg#icon-send"
+                    ></use>
+                  </svg>
+                </button>
+              </div>
             </form>
           </div>
         </section>
       </main>
-      <footer>
-        <p>© 2026 Habid B. Espinosa</p>
+      <footer class="footer text-paragraph-ubuntu">
+        <div class="u-text-center">
+          <p class="u-mb-8">
+            Developed by <span class="text-accent-primary">Habid Espinosa</span>
+          </p>
+          <p>
+            © 2026 <span class="text-accent-primary">Habid Espinosa</span>, All
+            rights reserved
+          </p>
+        </div>
+
+        <div class="footer-policy">
+          <a href="">Privacy Policy </a>
+          <a href="">Legal Disclosure </a>
+        </div>
+
+        <div class="footer-social">
+          <a href="">
+            <svg aria-hidden="true" class="icon">
+              <use
+                href="assets/icons/sprites/icon-sprite.svg#icon-github"
+              ></use>
+            </svg>
+          </a>
+          <a href="">
+            <svg aria-hidden="true" class="icon">
+              <use
+                href="assets/icons/sprites/icon-sprite.svg#icon-linkedin"
+              ></use>
+            </svg>
+          </a>
+          <a href="">
+            <svg aria-hidden="true" class="icon">
+              <use href="assets/icons/sprites/icon-sprite.svg#icon-mail"></use>
+            </svg>
+          </a>
+        </div>
         <div>
-          <img src="./assets/icons/github.svg" width="50" alt="" /><img
-            src="./assets/icons/icon-linkedin.svg"
-            width="50"
-            alt=""
-          /><img src="./assets/icons/icon-mail.svg" width="50" alt="" />
+          <p>
+            Designed By
+            <a
+              href="https://www.figma.com/files/team/1015000994616446520/resources/community/@johannleon2025?fuid=1015000990217786031"
+              target="_blank"
+              ><span class="text-accent-primary">JohannLeon</span></a
+            >
+          </p>
         </div>
       </footer>
     </div>

@@ -11,6 +11,7 @@
 @import url(./layout/about-me.css);
 @import url(./layout/skills.css);
 @import url(./layout/contact.css);
+@import url(./layout/footer.css);
 
 @import url(./utilities/typography.css);
 @import url(./utilities/utility-classes.css);

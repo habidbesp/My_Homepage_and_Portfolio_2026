@@ -1,0 +1,45 @@
+.footer {
+  border-top: 0.0625rem solid var(--color-gray-800);
+  background-color: var(--color-background-secondary);
+  padding: 1rem 8rem;
+  display: grid;
+  grid-template-columns: repeat(4, max-content);
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-policy {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 2rem;
+}
+
+.footer-policy a {
+  transition: color 0.3s linear;
+}
+
+.footer-policy a:hover,
+.footer-policy a:focus-visible {
+  color: var(--color-accent-secondary);
+}
+
+.footer-social {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.footer-social .icon {
+  --icon-size: 1rem;
+  --color-icon-custom: var(--color-text-dark);
+}
+
+.footer-social a {
+  background-color: var(--color-accent-secondary);
+  border-radius: 50%;
+  width: 2rem;
+  aspect-ratio: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

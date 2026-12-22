@@ -49,3 +49,15 @@
 .text-react {
   color: var(--color-react);
 }
+
+.u-mx-auto {
+  margin-inline: auto;
+}
+
+.u-text-center {
+  text-align: center;
+}
+
+.u-mb-8 {
+  margin-bottom: 0.5rem;
+}
