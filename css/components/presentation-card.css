@@ -53,11 +53,3 @@
   grid-template-columns: repeat(4, min-content);
   gap: 1rem;
 }
-
-.presentation-card-badge {
-  margin: auto;
-  padding: 0 0.5rem;
-  background-color: var(--color-accent-primary);
-  color: var(--color-text-dark);
-  border-radius: 0.5rem;
-}
