@@ -33,7 +33,9 @@
       "id": "interactive-agency",
       "title": "InteractiveAgency",
       "description": [
-        "InteractiveAgency is a responsive landing page built by recreating an original design from Symu. The project focuses on translating a visual design into a structured frontend implementation using semantic HTML5, CSS3, and Flexbox. It features responsive navigation, interactive hover effects, and a horizontally scrollable image gallery optimized for smaller screens."
+        "InteractiveAgency is a responsive landing page built by recreating an original design from Symu.",
+        "The project focuses on translating a visual design into a structured frontend implementation using semantic HTML5, CSS3, and Flexbox.",
+        "It features responsive navigation, interactive hover effects, and a horizontally scrollable image gallery optimized for smaller screens."
       ],
       "poster": "../assets/images/projects/interactive-agency-demo-poster.webp",
       "video": "../assets/videos/projects/interactive-agency-demo-grid.mp4",
@@ -49,7 +51,9 @@
       "id": "cocktail-haven",
       "title": "Cocktail Haven",
       "description": [
-        "Cocktail Haven is a React-based cocktail discovery application that uses TheCocktailDB API to search for cocktails by name, ingredients, and category. Users can explore search results, view detailed recipes in interactive modals, and save their favorite cocktails for later access. The application uses Zustand for state management, with favorites persisted in localStorage, while Zod provides runtime validation for form inputs and API responses. Built with TypeScript and Tailwind CSS, it features a responsive interface and reusable UI components powered by Headless UI."
+        "Cocktail Haven is a React-based cocktail discovery application that uses TheCocktailDB API to search for cocktails by name, ingredients, and category. Users can explore search results, view detailed recipes in interactive modals, and save their favorite cocktails for later access.",
+        "The application uses Zustand for state management, with favorites persisted in localStorage, while Zod provides runtime validation for form inputs and API responses.",
+        "Built with TypeScript and Tailwind CSS, it features a responsive interface and reusable UI components powered by Headless UI."
       ],
       "poster": "../assets/images/projects/cocktail-haven-demo-poster.webp",
       "video": "../assets/videos/projects/cocktail-haven-demo-grid.mp4",
@@ -75,7 +79,9 @@
       "id": "veterinary-app",
       "title": "Veterinary App",
       "description": [
-        "Veterinary App is a lightweight patient management application that allows users to register pets and their owners, including contact details, admission dates, and patient symptoms. Users can view patient records in a card-based layout, update existing entries through a shared form, and delete records when needed. Built with React and TypeScript, the application uses Zustand to manage CRUD operations and persist patient data in localStorage, while React Toastify provides feedback for user actions. Its responsive layout adapts to smaller screens by stacking the form and patient cards vertically."
+        "Veterinary App is a lightweight patient management application that allows users to register pets and their owners, including contact details, admission dates, and patient symptoms. Users can view patient records in a card-based layout, update existing entries through a shared form, and delete records when needed.",
+        "Built with React and TypeScript, the application uses Zustand to manage CRUD operations and persist patient data in localStorage, while React Toastify provides feedback for user actions.",
+        "Its responsive layout adapts to smaller screens by stacking the form and patient cards vertically."
       ],
       "poster": "../assets/images/projects/veterinary-app-demo-poster.webp",
       "video": "../assets/videos/projects/veterinary-app-demo-grid.mp4",
@@ -98,7 +104,8 @@
       "id": "weather-radar",
       "title": "Weather Radar",
       "description": [
-        "Weather Radar is a weather application that uses the OpenWeatherMap API to retrieve current weather conditions for cities around the world. Users can search by entering a city and selecting a country to view current, minimum, and maximum temperatures. Built with React and TypeScript, the application uses a custom hook to encapsulate API requests, manage loading and error states, and store weather data. Zod validates API responses, while CSS Modules provide scoped styling and a responsive layout. Spinkit displays loading indicators while weather data is being retrieved."
+        "Weather Radar is a weather application that uses the OpenWeatherMap API to retrieve current weather conditions for cities around the world. Users can search by entering a city and selecting a country to view current, minimum, and maximum temperatures.",
+        "Built with React and TypeScript, the application uses a custom hook to encapsulate API requests, manage loading and error states, and store weather data. Zod validates API responses, while CSS Modules provide scoped styling and a responsive layout. Spinkit displays loading indicators while weather data is being retrieved."
       ],
       "poster": "../assets/images/projects/weather-radar-demo-poster.webp",
       "video": "../assets/videos/projects/weather-radar-demo-grid.mp4",
