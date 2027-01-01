@@ -9,12 +9,16 @@
   column-gap: 2rem;
 }
 
+.column-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
 .card {
   box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
-  /* outline: 0.0625rem solid var(--color-accent-primary); */
   height: fit-content;
   background-color: var(--color-background-secondary);
-
   border-radius: 0 0 1rem 1rem;
 }
 

@@ -199,6 +199,31 @@
       },
       "categories": ["personal-project"],
       "scope": "frontend"
+    },
+    {
+      "id": "veterinary-app",
+      "title": "Veterinary App",
+      "description": [
+        "Veterinary App is a lightweight patient management application that allows users to register pets and their owners, including contact details, admission dates, and patient symptoms. Users can view patient records in a card-based layout, update existing entries through a shared form, and delete records when needed.",
+        "Built with React and TypeScript, the application uses Zustand to manage CRUD operations and persist patient data in localStorage, while React Toastify provides feedback for user actions.",
+        "Its responsive layout adapts to smaller screens by stacking the form and patient cards vertically."
+      ],
+      "poster": "../assets/images/projects/veterinary-app-demo-poster.webp",
+      "video": null,
+      "technologies": [
+        "react",
+        "vite",
+        "typescript",
+        "zustand",
+        "tailwind-css",
+        "react-toastify"
+      ],
+      "links": {
+        "repository": "https://github.com/habidbesp/veterinary-app",
+        "demo": "https://habid-badillo-veterinary-app.vercel.app/"
+      },
+      "categories": ["course-project", "web-app"],
+      "scope": "frontend"
     }
   ]
 }
